@@ -1,0 +1,347 @@
+2025-05-30 00:36:04: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:04:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:04:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:04:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:04:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:04:     at process.emit (node:events:530:35)
+2025-05-30 00:36:04:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:04:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:04:   errno: -4091,
+2025-05-30 00:36:04:   code: 'EADDRINUSE',
+2025-05-30 00:36:04:   syscall: 'bind',
+2025-05-30 00:36:04:   address: '0.0.0.0',
+2025-05-30 00:36:04:   port: 7000
+2025-05-30 00:36:04: }
+2025-05-30 00:36:04: Worker 1828 died (1)
+2025-05-30 00:36:04: Worker 11288 died (3221225786)
+2025-05-30 00:36:04: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:04:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:04:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:04:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:04:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:04:     at process.emit (node:events:530:35)
+2025-05-30 00:36:04:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:04:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:04:   errno: -4091,
+2025-05-30 00:36:04:   code: 'EADDRINUSE',
+2025-05-30 00:36:04:   syscall: 'bind',
+2025-05-30 00:36:04:   address: '0.0.0.0',
+2025-05-30 00:36:04:   port: 7000
+2025-05-30 00:36:04: }
+2025-05-30 00:36:04: Worker 10060 died (1)
+2025-05-30 00:36:05: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:05:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:05:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:05:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:05:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:05:     at process.emit (node:events:530:35)
+2025-05-30 00:36:05:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:05:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:05:   errno: -4091,
+2025-05-30 00:36:05:   code: 'EADDRINUSE',
+2025-05-30 00:36:05:   syscall: 'bind',
+2025-05-30 00:36:05:   address: '0.0.0.0',
+2025-05-30 00:36:05:   port: 7000
+2025-05-30 00:36:05: }
+2025-05-30 00:36:05: Worker 23808 died (1)
+2025-05-30 00:36:05: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:05:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:05:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:05:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:05:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:05:     at process.emit (node:events:530:35)
+2025-05-30 00:36:05:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:05:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:05:   errno: -4091,
+2025-05-30 00:36:05:   code: 'EADDRINUSE',
+2025-05-30 00:36:05:   syscall: 'bind',
+2025-05-30 00:36:05:   address: '0.0.0.0',
+2025-05-30 00:36:05:   port: 7000
+2025-05-30 00:36:05: }
+2025-05-30 00:36:05: Worker 26960 died (1)
+2025-05-30 00:36:05: Worker 27748 died (3221225786)
+2025-05-30 00:36:06: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:06:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:06:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:06:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:06:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:06:     at process.emit (node:events:530:35)
+2025-05-30 00:36:06:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:06:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:06:   errno: -4091,
+2025-05-30 00:36:06:   code: 'EADDRINUSE',
+2025-05-30 00:36:06:   syscall: 'bind',
+2025-05-30 00:36:06:   address: '0.0.0.0',
+2025-05-30 00:36:06:   port: 7000
+2025-05-30 00:36:06: }
+2025-05-30 00:36:06: Worker 30480 died (1)
+2025-05-30 00:36:06: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:06:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:06:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:06:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:06:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:06:     at process.emit (node:events:530:35)
+2025-05-30 00:36:06:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:06:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:06:   errno: -4091,
+2025-05-30 00:36:06:   code: 'EADDRINUSE',
+2025-05-30 00:36:06:   syscall: 'bind',
+2025-05-30 00:36:06:   address: '0.0.0.0',
+2025-05-30 00:36:06:   port: 7000
+2025-05-30 00:36:06: }
+2025-05-30 00:36:06: Worker 23040 died (1)
+2025-05-30 00:36:07: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:07:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:07:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:07:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:07:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:07:     at process.emit (node:events:530:35)
+2025-05-30 00:36:07:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:07:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:07:   errno: -4091,
+2025-05-30 00:36:07:   code: 'EADDRINUSE',
+2025-05-30 00:36:07:   syscall: 'bind',
+2025-05-30 00:36:07:   address: '0.0.0.0',
+2025-05-30 00:36:07:   port: 7000
+2025-05-30 00:36:07: }
+2025-05-30 00:36:07: Worker 12960 died (1)
+2025-05-30 00:36:08: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:08:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:08:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:08:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:08:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:08:     at process.emit (node:events:530:35)
+2025-05-30 00:36:08:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:08:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:08:   errno: -4091,
+2025-05-30 00:36:08:   code: 'EADDRINUSE',
+2025-05-30 00:36:08:   syscall: 'bind',
+2025-05-30 00:36:08:   address: '0.0.0.0',
+2025-05-30 00:36:08:   port: 7000
+2025-05-30 00:36:08: }
+2025-05-30 00:36:08: Worker 8412 died (1)
+2025-05-30 00:36:10: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:10:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:10:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:10:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:10:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:10:     at process.emit (node:events:530:35)
+2025-05-30 00:36:10:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:10:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:10:   errno: -4091,
+2025-05-30 00:36:10:   code: 'EADDRINUSE',
+2025-05-30 00:36:10:   syscall: 'bind',
+2025-05-30 00:36:10:   address: '0.0.0.0',
+2025-05-30 00:36:10:   port: 7000
+2025-05-30 00:36:10: }
+2025-05-30 00:36:10: Worker 11564 died (1)
+2025-05-30 00:36:10: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:10:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:10:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:10:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:10:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:10:     at process.emit (node:events:530:35)
+2025-05-30 00:36:10:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:10:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:10:   errno: -4091,
+2025-05-30 00:36:10:   code: 'EADDRINUSE',
+2025-05-30 00:36:10:   syscall: 'bind',
+2025-05-30 00:36:10:   address: '0.0.0.0',
+2025-05-30 00:36:10:   port: 7000
+2025-05-30 00:36:10: }
+2025-05-30 00:36:10: Worker 24064 died (1)
+2025-05-30 00:36:11: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:11:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:11:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:11:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:11:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:11:     at process.emit (node:events:530:35)
+2025-05-30 00:36:11:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:11:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:11:   errno: -4091,
+2025-05-30 00:36:11:   code: 'EADDRINUSE',
+2025-05-30 00:36:11:   syscall: 'bind',
+2025-05-30 00:36:11:   address: '0.0.0.0',
+2025-05-30 00:36:11:   port: 7000
+2025-05-30 00:36:11: }
+2025-05-30 00:36:11: Worker 29452 died (1)
+2025-05-30 00:36:11: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:11:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:11:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:11:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:11:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:11:     at process.emit (node:events:530:35)
+2025-05-30 00:36:11:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:11:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:11:   errno: -4091,
+2025-05-30 00:36:11:   code: 'EADDRINUSE',
+2025-05-30 00:36:11:   syscall: 'bind',
+2025-05-30 00:36:11:   address: '0.0.0.0',
+2025-05-30 00:36:11:   port: 7000
+2025-05-30 00:36:11: }
+2025-05-30 00:36:11: Worker 17976 died (1)
+2025-05-30 00:36:12: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:12:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:12:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:12:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:12:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:12:     at process.emit (node:events:530:35)
+2025-05-30 00:36:12:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:12:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:12:   errno: -4091,
+2025-05-30 00:36:12:   code: 'EADDRINUSE',
+2025-05-30 00:36:12:   syscall: 'bind',
+2025-05-30 00:36:12:   address: '0.0.0.0',
+2025-05-30 00:36:12:   port: 7000
+2025-05-30 00:36:12: }
+2025-05-30 00:36:12: Worker 23004 died (1)
+2025-05-30 00:36:12: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:12:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:12:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:12:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:12:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:12:     at process.emit (node:events:530:35)
+2025-05-30 00:36:12:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:12:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:12:   errno: -4091,
+2025-05-30 00:36:12:   code: 'EADDRINUSE',
+2025-05-30 00:36:12:   syscall: 'bind',
+2025-05-30 00:36:12:   address: '0.0.0.0',
+2025-05-30 00:36:12:   port: 7000
+2025-05-30 00:36:12: }
+2025-05-30 00:36:12: Worker 29756 died (1)
+2025-05-30 00:36:13: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:13:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:13:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:13:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:13:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:13:     at process.emit (node:events:530:35)
+2025-05-30 00:36:13:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:13:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:13:   errno: -4091,
+2025-05-30 00:36:13:   code: 'EADDRINUSE',
+2025-05-30 00:36:13:   syscall: 'bind',
+2025-05-30 00:36:13:   address: '0.0.0.0',
+2025-05-30 00:36:13:   port: 7000
+2025-05-30 00:36:13: }
+2025-05-30 00:36:13: Worker 18748 died (1)
+2025-05-30 00:36:13: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:13:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:13:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:13:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:13:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:13:     at process.emit (node:events:530:35)
+2025-05-30 00:36:13:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:13:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:13:   errno: -4091,
+2025-05-30 00:36:13:   code: 'EADDRINUSE',
+2025-05-30 00:36:13:   syscall: 'bind',
+2025-05-30 00:36:13:   address: '0.0.0.0',
+2025-05-30 00:36:13:   port: 7000
+2025-05-30 00:36:13: }
+2025-05-30 00:36:14: Worker 26936 died (1)
+2025-05-30 00:36:15: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:15:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:15:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:15:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:15:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:15:     at process.emit (node:events:530:35)
+2025-05-30 00:36:15:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:15:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:15:   errno: -4091,
+2025-05-30 00:36:15:   code: 'EADDRINUSE',
+2025-05-30 00:36:15:   syscall: 'bind',
+2025-05-30 00:36:15:   address: '0.0.0.0',
+2025-05-30 00:36:15:   port: 7000
+2025-05-30 00:36:15: }
+2025-05-30 00:36:15: Worker 24936 died (1)
+2025-05-30 00:36:15: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:15:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:15:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:15:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:15:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:15:     at process.emit (node:events:530:35)
+2025-05-30 00:36:15:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:15:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:15:   errno: -4091,
+2025-05-30 00:36:15:   code: 'EADDRINUSE',
+2025-05-30 00:36:15:   syscall: 'bind',
+2025-05-30 00:36:15:   address: '0.0.0.0',
+2025-05-30 00:36:15:   port: 7000
+2025-05-30 00:36:15: }
+2025-05-30 00:36:15: Worker 7836 died (1)
+2025-05-30 00:36:16: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:16:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:16:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:16:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:16:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:16:     at process.emit (node:events:530:35)
+2025-05-30 00:36:16:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:16:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:16:   errno: -4091,
+2025-05-30 00:36:16:   code: 'EADDRINUSE',
+2025-05-30 00:36:16:   syscall: 'bind',
+2025-05-30 00:36:16:   address: '0.0.0.0',
+2025-05-30 00:36:16:   port: 7000
+2025-05-30 00:36:16: }
+2025-05-30 00:36:16: Worker 27132 died (1)
+2025-05-30 00:36:16: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:16:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:16:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:16:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:16:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:16:     at process.emit (node:events:530:35)
+2025-05-30 00:36:16:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:16:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:16:   errno: -4091,
+2025-05-30 00:36:16:   code: 'EADDRINUSE',
+2025-05-30 00:36:16:   syscall: 'bind',
+2025-05-30 00:36:16:   address: '0.0.0.0',
+2025-05-30 00:36:16:   port: 7000
+2025-05-30 00:36:16: }
+2025-05-30 00:36:16: Worker 26916 died (1)
+2025-05-30 00:36:17: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:17:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:17:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:17:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:17:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:17:     at process.emit (node:events:530:35)
+2025-05-30 00:36:17:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:17:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:17:   errno: -4091,
+2025-05-30 00:36:17:   code: 'EADDRINUSE',
+2025-05-30 00:36:17:   syscall: 'bind',
+2025-05-30 00:36:17:   address: '0.0.0.0',
+2025-05-30 00:36:17:   port: 7000
+2025-05-30 00:36:17: }
+2025-05-30 00:36:17: Worker 30124 died (1)
+2025-05-30 00:36:17: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:17:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:17:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:17:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:17:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:17:     at process.emit (node:events:530:35)
+2025-05-30 00:36:17:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:17:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:17:   errno: -4091,
+2025-05-30 00:36:17:   code: 'EADDRINUSE',
+2025-05-30 00:36:17:   syscall: 'bind',
+2025-05-30 00:36:17:   address: '0.0.0.0',
+2025-05-30 00:36:17:   port: 7000
+2025-05-30 00:36:17: }
+2025-05-30 00:36:17: Worker 27660 died (1)
+2025-05-30 00:36:18: Server error: Error: bind EADDRINUSE 0.0.0.0:7000
+2025-05-30 00:36:18:     at listenOnPrimaryHandle (node:net:2018:18)
+2025-05-30 00:36:18:     at shared (node:internal/cluster/child:157:3)
+2025-05-30 00:36:18:     at Worker.<anonymous> (node:internal/cluster/child:110:7)
+2025-05-30 00:36:18:     at process.onInternalMessage (node:internal/cluster/utils:49:5)
+2025-05-30 00:36:18:     at process.emit (node:events:530:35)
+2025-05-30 00:36:18:     at emit (node:internal/child_process:949:14)
+2025-05-30 00:36:18:     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+2025-05-30 00:36:18:   errno: -4091,
+2025-05-30 00:36:18:   code: 'EADDRINUSE',
+2025-05-30 00:36:18:   syscall: 'bind',
+2025-05-30 00:36:18:   address: '0.0.0.0',
+2025-05-30 00:36:18:   port: 7000
+2025-05-30 00:36:18: }
+2025-05-30 00:36:18: Worker 12356 died (1)
